@@ -159,18 +159,16 @@
 .nwzbi [data-nwzbi-session-eta] { color: var(--nwz-blue-hover); font-weight: 600; }
 
 .nwzbi .nwzbi-current {
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: center;
-	gap: 4px 10px;
 	margin: 12px 0 0;
 	color: var(--nwz-text-2);
 	font-size: 13px;
 	text-align: center;
 }
 
-.nwzbi .nwzbi-current > span:first-child { color: var(--nwz-text); font-weight: 600; }
+.nwzbi .nwzbi-current > span:first-child { display: block; margin-bottom: 4px; color: var(--nwz-text); font-weight: 600; }
 .nwzbi .nwzbi-current > span:first-child::after { content: ":"; }
+.nwzbi .nwzbi-current-list { margin: 0; padding: 0; list-style: none; }
+.nwzbi .nwzbi-current-list li { margin: 0; line-height: 1.6; overflow-wrap: anywhere; }
 .nwzbi .nwzbi-status-error { margin: 12px 0 0; color: var(--nwz-red); }
 
 /* Diagnostics */

@@ -2,10 +2,10 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: NIBWOZ Better Img 1.3.0\n"
+"Project-Id-Version: NIBWOZ Better Img 1.3.1\n"
 "Report-Msgid-Bugs-To: https://nibwoz.com/\n"
-"POT-Creation-Date: 2026-11-23T13:35:47+00:00\n"
-"PO-Revision-Date: 2026-11-23 13:35+0000\n"
+"POT-Creation-Date: 2026-11-30T16:40:09+00:00\n"
+"PO-Revision-Date: 2026-11-30 16:40+0000\n"
 "Last-Translator: NIBWOZ\n"
 "Language-Team: Portuguese (Brazil)\n"
 "Language: pt_BR\n"
@@ -28,22 +28,22 @@ msgid "NWZ: optimize"
 msgstr "NWZ: otimizar"
 
 #. translators: 1: number of finished images, 2: total images in the round.
-#: includes/Admin.php:61 includes/Admin.php:63 includes/Admin.php:666
+#: includes/Admin.php:61 includes/Admin.php:63 includes/Admin.php:668
 #, php-format
 msgid "%1$s of %2$s image"
 msgid_plural "%1$s of %2$s images"
 msgstr[0] "%1$s de %2$s imagem"
 msgstr[1] "%1$s de %2$s imagens"
 
-#: includes/Admin.php:64 includes/Admin.php:664
+#: includes/Admin.php:64 includes/Admin.php:666
 msgid "No images in the queue"
 msgstr "Nenhuma imagem na fila"
 
-#: includes/Admin.php:65 includes/Admin.php:504
+#: includes/Admin.php:65 includes/Admin.php:506
 msgid "Current round"
 msgstr "Rodada atual"
 
-#: includes/Admin.php:66 includes/Admin.php:504
+#: includes/Admin.php:66 includes/Admin.php:506
 msgid "Last round"
 msgstr "Última rodada"
 
@@ -206,7 +206,7 @@ msgstr "Economia"
 msgid "Increase"
 msgstr "Aumento"
 
-#: includes/Admin.php:166 includes/Admin.php:550 includes/Admin.php:565
+#: includes/Admin.php:166 includes/Admin.php:552 includes/Admin.php:567
 msgid "Not reported"
 msgstr "Não informado"
 
@@ -246,7 +246,7 @@ msgstr "Reotimizar imagem"
 msgid "Optimize image"
 msgstr "Otimizar imagem"
 
-#: includes/Admin.php:189 includes/Admin.php:212 includes/Admin.php:617 includes/Admin.php:626
+#: includes/Admin.php:189 includes/Admin.php:212 includes/Admin.php:619 includes/Admin.php:628
 msgid "You do not have permission to do this."
 msgstr "Permissão insuficiente."
 
@@ -274,11 +274,11 @@ msgstr "Início"
 msgid "Optimization"
 msgstr "Otimização"
 
-#: includes/Admin.php:287 includes/Admin.php:416 includes/Admin.php:449 includes/Admin.php:512
+#: includes/Admin.php:287 includes/Admin.php:416 includes/Admin.php:449 includes/Admin.php:514
 msgid "Processing"
 msgstr "Processamento"
 
-#: includes/Admin.php:288 includes/Admin.php:546
+#: includes/Admin.php:288 includes/Admin.php:548
 msgid "Diagnostics"
 msgstr "Diagnóstico"
 
@@ -326,7 +326,7 @@ msgid "Image added to the queue."
 msgstr "Imagem adicionada à fila."
 
 #. translators: %s: number of images.
-#: includes/Admin.php:342 includes/Admin.php:630
+#: includes/Admin.php:342 includes/Admin.php:632
 #, php-format
 msgid "%s image added to the queue."
 msgid_plural "%s images added to the queue."
@@ -356,7 +356,7 @@ msgstr[1] "Nenhuma imagem elegível foi encontrada na Biblioteca de Mídia (%s i
 
 #. translators: %s: number of skipped attachments.
 #. translators: %s: number of images.
-#: includes/Admin.php:346 includes/Admin.php:630
+#: includes/Admin.php:346 includes/Admin.php:632
 msgid "No eligible image was found in the Media Library."
 msgstr "Nenhuma imagem elegível foi encontrada na Biblioteca de Mídia."
 
@@ -571,7 +571,7 @@ msgid "Changing the format applies to the next conversions. To convert what alre
 msgstr "Trocar o formato vale para as próximas conversões. Para converter o que já existe, use %s."
 
 #. translators: %s: link to the "Re-optimize the whole library" action.
-#: includes/Admin.php:444 includes/Admin.php:514
+#: includes/Admin.php:444 includes/Admin.php:516
 msgid "Re-optimize the whole library"
 msgstr "Reotimizar toda a biblioteca"
 
@@ -736,408 +736,408 @@ msgstr "Falhas"
 msgid "Round progress"
 msgstr "Progresso da rodada"
 
-#: includes/Admin.php:498
+#: includes/Admin.php:500
 msgid "Converting now"
 msgstr "Convertendo agora"
 
-#: includes/Admin.php:506
+#: includes/Admin.php:508
 msgid "Elapsed time:"
 msgstr "Tempo decorrido:"
 
-#: includes/Admin.php:506
+#: includes/Admin.php:508
 msgid "files converted"
 msgstr "arquivos convertidos"
 
-#: includes/Admin.php:506
+#: includes/Admin.php:508
 msgid "files/s"
 msgstr "arquivos/s"
 
-#: includes/Admin.php:512
+#: includes/Admin.php:514
 msgid "Library"
 msgstr "Biblioteca"
 
-#: includes/Admin.php:512
+#: includes/Admin.php:514
 msgid "Optimize one image from the Media Library or process the whole library."
 msgstr "Otimize uma imagem pela Biblioteca de Mídia ou processe todo o acervo."
 
-#: includes/Admin.php:513
+#: includes/Admin.php:515
 msgid "Bulk actions"
 msgstr "Ações em massa"
 
-#: includes/Admin.php:513
+#: includes/Admin.php:515
 msgid "The whole library is only queued after this manual action. Each active optimized copy is replaced only after the new file is validated."
 msgstr "A biblioteca inteira só entra na fila após esta ação manual. Cada derivado ativo é substituído somente depois de validar o novo arquivo."
 
-#: includes/Admin.php:514
+#: includes/Admin.php:516
 msgid "Optimize the whole library"
 msgstr "Otimizar toda a biblioteca"
 
-#: includes/Admin.php:515
+#: includes/Admin.php:517
 msgid "Stop conversion"
 msgstr "Parar conversão"
 
-#: includes/Admin.php:516
+#: includes/Admin.php:518
 msgid "Resume queue"
 msgstr "Retomar fila"
 
-#: includes/Admin.php:517
+#: includes/Admin.php:519
 msgid "Retry failures"
 msgstr "Repetir falhas"
 
-#: includes/Admin.php:518
+#: includes/Admin.php:520
 msgid "Open the Media Library"
 msgstr "Abrir Biblioteca de Mídia"
 
-#: includes/Admin.php:518
+#: includes/Admin.php:520
 msgid "Stopping removes the pending tasks. An image that is already being written finishes safely; the originals are not changed."
 msgstr "Ao parar, as tarefas pendentes são removidas. Uma imagem que já estiver sendo gravada termina com segurança; os originais não são alterados."
 
-#: includes/Admin.php:519
+#: includes/Admin.php:521
 msgid "The queue has been pending for more than two minutes without an active worker. \"Resume queue\" runs a recovery round locally."
 msgstr "A fila está pendente há mais de dois minutos sem processo ativo. “Retomar fila” executa localmente uma rodada de recuperação."
 
-#: includes/Admin.php:523
+#: includes/Admin.php:525
 msgid "Recent failures"
 msgstr "Falhas recentes"
 
-#: includes/Admin.php:523
+#: includes/Admin.php:525
 msgid "Attachment"
 msgstr "Anexo"
 
-#: includes/Admin.php:523
+#: includes/Admin.php:525
 msgid "Attempts"
 msgstr "Tentativas"
 
-#: includes/Admin.php:523
+#: includes/Admin.php:525
 msgid "Error"
 msgstr "Erro"
 
-#: includes/Admin.php:523
+#: includes/Admin.php:525
 msgid "Updated (UTC)"
 msgstr "Atualização (UTC)"
 
 #. translators: %s: confirmation phrase to type.
-#: includes/Admin.php:528
+#: includes/Admin.php:530
 #, php-format
 msgid "Type %s to confirm"
 msgstr "Digite %s para confirmar"
 
-#: includes/Admin.php:529
+#: includes/Admin.php:531
 msgid "Delete all optimized images"
 msgstr "Apagar todas as imagens otimizadas"
 
-#: includes/Admin.php:529
+#: includes/Admin.php:531
 msgid "Removes only the optimized copies registered by the plugin, including legacy structures. The original files and the WordPress metadata stay intact. The site goes back to serving the originals."
 msgstr "Remove somente derivados registrados pelo plugin, inclusive estruturas antigas. Os arquivos originais e os metadados do WordPress permanecem intactos. O site volta a servir os originais."
 
-#: includes/Admin.php:529
+#: includes/Admin.php:531
 msgid "Delete optimized images"
 msgstr "Apagar imagens otimizadas"
 
-#: includes/Admin.php:545
+#: includes/Admin.php:547
 msgid "Available"
 msgstr "Disponível"
 
-#: includes/Admin.php:545
+#: includes/Admin.php:547
 msgid "Unavailable"
 msgstr "Indisponível"
 
-#: includes/Admin.php:546 includes/Admin.php:605
+#: includes/Admin.php:548 includes/Admin.php:607
 msgid "Environment"
 msgstr "Ambiente"
 
-#: includes/Admin.php:546
+#: includes/Admin.php:548
 msgid "Capabilities detected on the server and the recent processing history."
 msgstr "Capacidades detectadas no servidor e histórico recente do processamento."
 
-#: includes/Admin.php:549
+#: includes/Admin.php:551
 msgid "Web server"
 msgstr "Servidor web"
 
-#: includes/Admin.php:549
+#: includes/Admin.php:551
 msgid "Not identified"
 msgstr "Não identificado"
 
-#: includes/Admin.php:550
+#: includes/Admin.php:552
 msgid "Identification"
 msgstr "Identificação"
 
-#: includes/Admin.php:552
+#: includes/Admin.php:554
 msgid "System"
 msgstr "Sistema"
 
-#: includes/Admin.php:553
+#: includes/Admin.php:555
 msgid "Database"
 msgstr "Banco de dados"
 
-#: includes/Admin.php:554
+#: includes/Admin.php:556
 msgid "Named locks"
 msgstr "Locks nomeados"
 
-#: includes/Admin.php:554
+#: includes/Admin.php:556
 msgid "Unavailable; processing is blocked"
 msgstr "Indisponíveis; processamento bloqueado"
 
-#: includes/Admin.php:555
+#: includes/Admin.php:557
 msgid "Disabled; a real cron job is required"
 msgstr "Desativado; exige cron real"
 
-#: includes/Admin.php:555
+#: includes/Admin.php:557
 msgid "Active"
 msgstr "Ativo"
 
-#: includes/Admin.php:560
+#: includes/Admin.php:562
 msgid "Server"
 msgstr "Servidor"
 
-#: includes/Admin.php:560
+#: includes/Admin.php:562
 msgid "PHP extensions"
 msgstr "Extensões PHP"
 
-#: includes/Admin.php:561
+#: includes/Admin.php:563
 msgid "Image engines"
 msgstr "Motores de imagem"
 
-#: includes/Admin.php:561
+#: includes/Admin.php:563
 msgid "GD and Imagick are the native engines exposed by WordPress. Other converters need a dedicated integration and are not offered as a fake option."
 msgstr "GD e Imagick são os motores nativos expostos pelo WordPress. Outros conversores exigem uma integração específica e não aparecem como opção falsa."
 
-#: includes/Admin.php:563
+#: includes/Admin.php:565
 msgid "Selected"
 msgstr "Selecionado"
 
-#: includes/Admin.php:564
+#: includes/Admin.php:566
 msgid "Status"
 msgstr "Situação"
 
-#: includes/Admin.php:565
+#: includes/Admin.php:567
 msgid "Version"
 msgstr "Versão"
 
-#: includes/Admin.php:566
+#: includes/Admin.php:568
 msgid "Confirmed writing"
 msgstr "Gravação confirmada"
 
-#: includes/Admin.php:566
+#: includes/Admin.php:568
 msgid "none"
 msgstr "nenhuma"
 
-#: includes/Admin.php:567
+#: includes/Admin.php:569
 msgid "Announced reading"
 msgstr "Leitura anunciada"
 
-#: includes/Admin.php:567
+#: includes/Admin.php:569
 msgid "none detected"
 msgstr "nenhuma detectada"
 
-#: includes/Admin.php:568
+#: includes/Admin.php:570
 msgid "Uses the GD functions available in this installation. Reading and writing support may differ."
 msgstr "Usa as funções GD disponíveis nesta instalação. O suporte de leitura e de gravação pode ser diferente."
 
-#: includes/Admin.php:568
+#: includes/Admin.php:570
 msgid "Uses the WordPress Imagick editor and the codecs available in this server's ImageMagick."
 msgstr "Usa o editor Imagick do WordPress e os codecs disponíveis no ImageMagick deste servidor."
 
-#: includes/Admin.php:573
+#: includes/Admin.php:575
 msgid "Recent processing"
 msgstr "Processamentos recentes"
 
-#: includes/Admin.php:573
+#: includes/Admin.php:575
 msgid "\"Measured simultaneous maximum\" counts how many conversions really overlapped in time. If it stays below the configured value, the hosting is queuing the requests and converting fewer images at the same time."
 msgstr "“Máximo simultâneo medido” conta quantas conversões realmente se sobrepuseram no tempo. Se ele ficar abaixo do valor configurado, a hospedagem está enfileirando as requisições e convertendo menos imagens ao mesmo tempo."
 
-#: includes/Admin.php:574
+#: includes/Admin.php:576
 msgid "No processing recorded in the last seven days."
 msgstr "Nenhum processamento registrado nos últimos sete dias."
 
-#: includes/Admin.php:576
+#: includes/Admin.php:578
 msgid "Start (UTC)"
 msgstr "Início (UTC)"
 
-#: includes/Admin.php:576
+#: includes/Admin.php:578
 msgid "At the same time (configured)"
 msgstr "Ao mesmo tempo (configurado)"
 
-#: includes/Admin.php:576
+#: includes/Admin.php:578
 msgid "Processes started"
 msgstr "Processos iniciados"
 
-#: includes/Admin.php:576
+#: includes/Admin.php:578
 msgid "Measured simultaneous maximum"
 msgstr "Máximo simultâneo medido"
 
-#: includes/Admin.php:576
+#: includes/Admin.php:578
 msgid "Images"
 msgstr "Imagens"
 
-#: includes/Admin.php:576
+#: includes/Admin.php:578
 msgid "Round"
 msgstr "Rodada"
 
-#: includes/Admin.php:585
+#: includes/Admin.php:587
 msgid "through Cloudflare"
 msgstr "via Cloudflare"
 
-#: includes/Admin.php:585
+#: includes/Admin.php:587
 msgid "through a proxy or CDN"
 msgstr "via proxy ou CDN"
 
-#: includes/Admin.php:585
+#: includes/Admin.php:587
 msgid "directly to the server"
 msgstr "direto ao servidor"
 
-#: includes/Admin.php:587
+#: includes/Admin.php:589
 msgid "Internal queue calls"
 msgstr "Chamadas internas da fila"
 
 #. translators: %s: date and time of the last dispatch.
-#: includes/Admin.php:590
+#: includes/Admin.php:592
 #, php-format
 msgid "Dispatched on %s without any call received. A firewall, Cloudflare (Bot Fight Mode, WAF) or a wp-admin access block may be stopping the server's own requests; use \"Resume queue\" and allow admin-post.php for the server IP."
 msgstr "Disparo em %s sem chamada recebida. Um firewall, o Cloudflare (Bot Fight Mode, WAF) ou um bloqueio de acesso a wp-admin pode estar barrando as requisições do próprio servidor; use “Retomar fila” e libere admin-post.php para o IP do servidor."
 
-#: includes/Admin.php:592
+#: includes/Admin.php:594
 msgid "Not recorded yet"
 msgstr "Ainda não registradas"
 
 #. translators: 1: date and time, 2: route, such as "through Cloudflare".
-#: includes/Admin.php:594
+#: includes/Admin.php:596
 #, php-format
 msgid "Received on %1$s, %2$s"
 msgstr "Recebidas em %1$s, %2$s"
 
 #. translators: 1: date and time, 2: route, such as "through Cloudflare".
-#: includes/Admin.php:594
+#: includes/Admin.php:596
 msgid "unknown route"
 msgstr "rota desconhecida"
 
-#: includes/Admin.php:600
+#: includes/Admin.php:602
 msgid "Information"
 msgstr "Informações"
 
-#: includes/Admin.php:600
+#: includes/Admin.php:602
 msgid "About the plugin"
 msgstr "Sobre o plugin"
 
-#: includes/Admin.php:600
+#: includes/Admin.php:602
 msgid "Development, environment, support and storage of NIBWOZ Better Img."
 msgstr "Desenvolvimento, ambiente, suporte e armazenamento do NIBWOZ Better Img."
 
 #. translators: 1: plugin version, 2: NIBWOZ UI kit version.
-#: includes/Admin.php:602
+#: includes/Admin.php:604
 #, php-format
 msgid "Version %1$s · NIBWOZ UI %2$s"
 msgstr "Versão %1$s · NIBWOZ UI %2$s"
 
-#: includes/Admin.php:603
+#: includes/Admin.php:605
 msgid "Non-destructive optimization for the WordPress Media Library."
 msgstr "Otimização não destrutiva para a Biblioteca de Mídia do WordPress."
 
-#: includes/Admin.php:604
+#: includes/Admin.php:606
 msgid "Development"
 msgstr "Desenvolvimento"
 
-#: includes/Admin.php:604
+#: includes/Admin.php:606
 msgid "Developer"
 msgstr "Desenvolvedor"
 
-#: includes/Admin.php:604
+#: includes/Admin.php:606
 msgid "Company"
 msgstr "Empresa"
 
-#: includes/Admin.php:604
+#: includes/Admin.php:606
 msgid "Plugin version"
 msgstr "Versão do plugin"
 
-#: includes/Admin.php:604
+#: includes/Admin.php:606
 msgid "Interface kit"
 msgstr "Kit de interface"
 
-#: includes/Admin.php:605
+#: includes/Admin.php:607
 msgid "Installation"
 msgstr "Instalação"
 
-#: includes/Admin.php:605
+#: includes/Admin.php:607
 msgid "Multisite"
 msgstr "Multisite"
 
-#: includes/Admin.php:605
+#: includes/Admin.php:607
 msgid "Single site"
 msgstr "Site único"
 
-#: includes/Admin.php:606
+#: includes/Admin.php:608
 msgid "About NIBWOZ"
 msgstr "Sobre a NIBWOZ"
 
-#: includes/Admin.php:606
+#: includes/Admin.php:608
 msgid "Hosting, WordPress, domains, development and technical support."
 msgstr "Hospedagem, WordPress, domínios, desenvolvimento e suporte técnico."
 
-#: includes/Admin.php:606
+#: includes/Admin.php:608
 msgid "NIBWOZ website"
 msgstr "Site da NIBWOZ"
 
-#: includes/Admin.php:606
+#: includes/Admin.php:608
 msgid "About the company"
 msgstr "Conheça a empresa"
 
-#: includes/Admin.php:607
+#: includes/Admin.php:609
 msgid "Support and documentation"
 msgstr "Suporte e documentação"
 
-#: includes/Admin.php:607
+#: includes/Admin.php:609
 msgid "For questions about the plugin or the services, use the company's official channels."
 msgstr "Para dúvidas sobre o plugin ou os serviços, use os canais oficiais da empresa."
 
-#: includes/Admin.php:607
+#: includes/Admin.php:609
 msgid "Knowledge base"
 msgstr "Base de conhecimento"
 
-#: includes/Admin.php:607
+#: includes/Admin.php:609
 msgid "Open a ticket"
 msgstr "Abrir chamado"
 
-#: includes/Admin.php:608
+#: includes/Admin.php:610
 msgid "Storage and delivery"
 msgstr "Armazenamento e entrega"
 
-#: includes/Admin.php:608
+#: includes/Admin.php:610
 msgid "The original files and the Media Library metadata are not changed."
 msgstr "Os arquivos originais e os metadados da Biblioteca de Mídia não são alterados."
 
-#: includes/Admin.php:608
+#: includes/Admin.php:610
 msgid "Optimized copies are stored in uploads/nwz-better-img/year/month, keeping any existing subfolders."
 msgstr "Os derivados ficam em uploads/nwz-better-img/ano/mês, preservando eventuais subpastas existentes."
 
-#: includes/Admin.php:608
+#: includes/Admin.php:610
 msgid "Settings and records stay in this WordPress site. The plugin sends no telemetry to NIBWOZ."
 msgstr "Configurações e registros permanecem neste WordPress. O plugin não envia telemetria à NIBWOZ."
 
-#: includes/Admin.php:608
+#: includes/Admin.php:610
 msgid "Public delivery is optional, off by default and does not depend on .htaccess rules."
 msgstr "A entrega pública é opcional, fica desligada por padrão e não depende de regras no .htaccess."
 
-#: includes/Admin.php:608
+#: includes/Admin.php:610
 msgid "NIBWOZ privacy policy"
 msgstr "Política de privacidade da NIBWOZ"
 
-#: includes/Admin.php:609
+#: includes/Admin.php:611
 msgid "Uninstall and database"
 msgstr "Desinstalação e banco de dados"
 
-#: includes/Admin.php:610
+#: includes/Admin.php:612
 msgid "Delete all data on uninstall"
 msgstr "Apagar todos os dados ao desinstalar"
 
-#: includes/Admin.php:610
+#: includes/Admin.php:612
 msgid "Removes the settings, queues, records and optimized copies created by the plugin, only when it is deleted from the Plugins screen."
 msgstr "Remove configurações, filas, registros e derivados criados pelo plugin somente quando ele for excluído pelo painel de Plugins."
 
-#: includes/Admin.php:611
+#: includes/Admin.php:613
 msgid "Off is the safe default: deactivating or uninstalling keeps the data for a possible reinstall. On runs the complete, verified cleanup; the original WordPress files are always preserved."
 msgstr "Desligado é o padrão seguro: desativar ou desinstalar preserva os dados para uma possível reinstalação. Ligado executa a limpeza completa e verificada; os arquivos originais do WordPress continuam preservados."
 
-#: includes/Admin.php:628
+#: includes/Admin.php:630
 msgid "The library scan failed. Nothing was deleted; please try again."
 msgstr "A varredura da biblioteca falhou. Nada foi apagado; tente novamente."
 

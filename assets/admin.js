@@ -74,7 +74,10 @@
 
             const current=Array.isArray(payload.current)?payload.current:[];
             const currentBox=root.querySelector('[data-nwzbi-current]');
-            if (currentBox) { currentBox.hidden=!current.length; setText('[data-nwzbi-current-list]',current.join(' · ')); }
+            if (currentBox) {
+                currentBox.hidden=!current.length;
+                currentBox.querySelector('[data-nwzbi-current-list]')?.replaceChildren(...current.map(file=>text('li',file)));
+            }
 
             const active=Boolean(payload.activity);
             root.classList.toggle('is-active',active);

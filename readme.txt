@@ -4,7 +4,7 @@ Tags: image optimization, webp, avif, compress images, media library
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.3
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,6 +72,9 @@ The plugin ships with a Brazilian Portuguese (pt_BR) translation and a POT file 
 
 == Changelog ==
 
+= 1.3.1 =
+* Processing monitor: the files being converted are listed one per line instead of on a single line separated by dots.
+
 = 1.3.0 =
 * Interface: updated to NIBWOZ UI 1.2.0. Confirmations (settings saved, images queued, queue stopped and others) appear as a short message in the center of the screen that fades out; errors stay as fixed notices. Busy buttons show a spinning update icon.
 * The result parameters are removed from the address after display, so reloading the page does not repeat the message.
@@ -90,6 +93,9 @@ The plugin ships with a Brazilian Portuguese (pt_BR) translation and a POT file 
 * Accessible field names, no extra queries on public pages and faster delivery.
 
 == Upgrade Notice ==
+
+= 1.3.1 =
+Visual adjustment in the processing monitor.
 
 = 1.3.0 =
 Interface update (NIBWOZ UI 1.2.0). No change to optimization or delivery.

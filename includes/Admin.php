@@ -495,7 +495,9 @@ final class Admin {
         $html.='<div class="nwz-counters nwzbi-counters">' . self::counter('pending',__('Pending','nibwoz-better-img'),(int)$counts['pending']) . self::counter('processing',_x('Processing','queue state','nibwoz-better-img'),(int)$counts['processing']) . self::counter('done',__('Completed','nibwoz-better-img'),(int)$counts['done']) . self::counter('failed',__('Failures','nibwoz-better-img'),(int)$counts['failed']) . '</div>';
         $html.='<div class="nwz-meter"><div class="nwz-meter-label"><strong data-nwzbi-progress-label>' . esc_html(self::progressLabel((int)$progress['finished'],(int)$progress['total'])) . '</strong><span data-nwzbi-progress-percent>' . esc_html(number_format_i18n((float)$progress['percent'],1) . '%') . '</span></div><div class="nwz-track nwzbi-track" role="progressbar" aria-label="' . esc_attr__('Round progress','nibwoz-better-img') . '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' . esc_attr((string)$progress['percent']) . '"><span data-nwzbi-progress-bar style="width:' . esc_attr((string)$progress['percent']) . '%"></span></div></div>';
         $html.=self::sessionLine($queue['session']??[]);
-        $html.='<p class="nwzbi-current"' . (empty($queue['current'])?' hidden':'') . ' data-nwzbi-current><span>' . esc_html__('Converting now','nibwoz-better-img') . '</span><span data-nwzbi-current-list>' . esc_html(implode(' · ',(array)($queue['current']??[]))) . '</span></p>';
+        $items='';
+        foreach ((array)($queue['current']??[]) as $file) { $items.='<li>' . esc_html((string)$file) . '</li>'; }
+        $html.='<div class="nwzbi-current"' . ($items===''?' hidden':'') . ' data-nwzbi-current><span>' . esc_html__('Converting now','nibwoz-better-img') . '</span><ul class="nwzbi-current-list" data-nwzbi-current-list>' . $items . '</ul></div>';
         return $html . '</section>';
     }
 
