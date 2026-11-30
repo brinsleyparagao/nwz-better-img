@@ -1,5 +1,5 @@
 /*!
- * NIBWOZ UI 1.2.0 — kit visual dos plugins NIBWOZ (Fluent adaptado à marca).
+ * NIBWOZ UI 1.3.0 — kit visual dos plugins NIBWOZ (Fluent adaptado à marca).
  * Fonte única: não edite a cópia dentro de um plugin; altere o kit e copie de novo.
  * Tudo fica dentro de .nwz-ui: nada vaza para o restante do painel.
  * Fontes Manrope e Changa (SIL OFL 1.1) servidas pela pasta fonts/ do kit, sem Google Fonts remoto.
@@ -217,28 +217,8 @@
 }
 
 /* Controles */
-.nwz-ui .button,
-.nwz-ui input[type="text"],
-.nwz-ui input[type="url"],
-.nwz-ui input[type="number"],
-.nwz-ui select,
-.nwz-ui textarea {
+.nwz-ui .button {
 	border-radius: var(--nwz-radius-ctl);
-}
-
-.nwz-ui input[type="text"],
-.nwz-ui input[type="url"],
-.nwz-ui input[type="number"],
-.nwz-ui select,
-.nwz-ui textarea {
-	border-color: var(--nwz-gray);
-}
-
-.nwz-ui input:focus,
-.nwz-ui select:focus,
-.nwz-ui textarea:focus {
-	border-color: var(--nwz-blue);
-	box-shadow: 0 0 0 1px var(--nwz-blue);
 }
 
 .nwz-ui .button {
@@ -284,9 +264,6 @@
 }
 
 .nwz-ui .button:focus-visible,
-.nwz-ui input:focus-visible,
-.nwz-ui select:focus-visible,
-.nwz-ui textarea:focus-visible,
 .nwz-ui summary:focus-visible {
 	outline: 2px solid var(--nwz-blue);
 	outline-offset: 2px;
@@ -322,9 +299,6 @@
 
 .nwz-ui textarea {
 	width: 100%;
-	min-height: 96px;
-	font-family: var(--nwz-font-mono);
-	font-size: 13px;
 }
 
 .nwz-ui code {
@@ -507,11 +481,6 @@
 	font-weight: 600;
 }
 
-.nwz-field > small {
-	color: var(--nwz-text-3);
-	line-height: 1.45;
-}
-
 .nwz-field select {
 	max-width: 320px;
 }
@@ -524,7 +493,6 @@
 
 .nwz-input-unit input {
 	width: 120px;
-	margin: 0;
 }
 
 .nwz-input-unit span {
@@ -618,12 +586,6 @@
 .nwz-toggle-text strong {
 	color: var(--nwz-text);
 	font-weight: 600;
-}
-
-.nwz-toggle-text small {
-	margin-top: 3px;
-	color: var(--nwz-text-3);
-	line-height: 1.45;
 }
 
 /* Salvar na barra lateral */
@@ -863,7 +825,6 @@
 .nwz-inline-field input {
 	flex: 1 1 320px;
 	min-width: 0;
-	margin: 0;
 }
 
 /* Avisos */
@@ -1158,8 +1119,6 @@
 
 .nwz-ui .nwz-danger-field input {
 	width: 100%;
-	margin: 0;
-	border-color: var(--nwz-orange-text);
 }
 
 .nwz-ui .nwz-danger .nwz-danger-form .button {
@@ -1213,6 +1172,118 @@
 
 .nwz-ui .description {
 	color: var(--nwz-text-3);
+}
+
+/*
+ * Campos blindados (1.3.0). CSS de tema, plugins ou do ambiente não altera os campos,
+ * as ajudas nem o foco das telas do kit: escopo .wp-core-ui .wrap.nwz-ui (especificidade 0,4,1)
+ * e !important em cada propriedade visual. Só um seletor de ID com !important vence.
+ */
+.wp-core-ui .wrap.nwz-ui :is(input[type="text"], input[type="password"], input[type="email"], input[type="search"], input[type="tel"], input[type="number"], input[type="url"], select, textarea) {
+	box-sizing: border-box !important;
+	margin: 0 1px !important;
+	color: #1e1e1e !important;
+	font-style: normal !important;
+	font-weight: 400 !important;
+	letter-spacing: normal !important;
+	text-transform: none !important;
+	text-shadow: none !important;
+	background-color: var(--nwz-surface) !important;
+	border: 1px solid var(--nwz-gray) !important;
+	border-radius: var(--nwz-radius-ctl) !important;
+	box-shadow: none !important;
+	outline: 0 !important;
+}
+
+.wp-core-ui .wrap.nwz-ui :is(input[type="text"], input[type="password"], input[type="email"], input[type="search"], input[type="tel"], input[type="number"], input[type="url"], select) {
+	font-family: var(--nwz-font) !important;
+	font-size: 14px !important;
+}
+
+.wp-core-ui .wrap.nwz-ui :is(input[type="text"], input[type="password"], input[type="email"], input[type="search"], input[type="tel"], input[type="number"], input[type="url"]) {
+	height: 40px !important;
+	min-height: 40px !important;
+	max-height: 40px !important;
+	padding: 0 12px !important;
+	line-height: normal !important;
+	background-image: none !important;
+}
+
+.wp-core-ui .wrap.nwz-ui select:not([hidden]) {
+	height: 40px !important;
+	min-height: 40px !important;
+	max-height: 40px !important;
+	padding: 0 24px 0 12px !important;
+	line-height: 38px !important;
+	background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M5%206l5%205%205-5%202%201-7%207-7-7%202-1z%22%20fill%3D%22%231e1e1e%22%2F%3E%3C%2Fsvg%3E") !important;
+	background-repeat: no-repeat !important;
+	background-position: right 8px top 55% !important;
+	background-size: 16px 16px !important;
+	-webkit-appearance: none !important;
+	appearance: none !important;
+}
+
+/*
+ * Área de texto: monoespaçada (listas de caminhos, regras, código), largura total sem margem lateral.
+ * :not([hidden]) só iguala a especificidade (0,4,1) da regra geral acima, para esta vencer por vir depois.
+ */
+.wp-core-ui .wrap.nwz-ui textarea:not([hidden]) {
+	height: auto !important;
+	min-height: 96px !important;
+	max-height: none !important;
+	margin: 0 !important;
+	padding: 8px 12px !important;
+	font-family: var(--nwz-font-mono) !important;
+	font-size: 13px !important;
+	line-height: 1.42857143 !important;
+	background-image: none !important;
+}
+
+/* Foco dos campos (teclado e clique): só a borda azul engrossada para 2 px, sem contorno afastado. */
+.wp-core-ui .wrap.nwz-ui :is(input[type="text"], input[type="password"], input[type="email"], input[type="search"], input[type="tel"], input[type="number"], input[type="url"], select, textarea):is(:focus, :focus-visible) {
+	outline: 0 !important;
+	outline-offset: 0 !important;
+	border-color: var(--nwz-blue) !important;
+	box-shadow: 0 0 0 1px var(--nwz-blue) !important;
+}
+
+/* Campo com botão: o campo não estica até a altura do botão no celular. */
+.wp-core-ui .wrap.nwz-ui .nwz-inline-field > div {
+	align-items: center !important;
+}
+
+.wp-core-ui .wrap.nwz-ui :is(.nwz-inline-field, .nwz-input-unit, .nwz-danger-field) input {
+	margin: 0 !important;
+}
+
+/* Zona de perigo: borda laranja de 5,05:1 no campo de confirmação (o foco continua azul). */
+.wp-core-ui .wrap.nwz-ui .nwz-danger-field input:not(:focus) {
+	border-color: var(--nwz-orange-text) !important;
+}
+
+/* Ajudas: um único estilo para .nwz-field > small e .nwz-toggle-text small. */
+.wp-core-ui .wrap.nwz-ui :is(.nwz-field > small, .nwz-toggle-text small) {
+	display: block !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	color: var(--nwz-text-3) !important;
+	font-family: var(--nwz-font) !important;
+	font-size: 10.8333px !important;
+	font-style: normal !important;
+	font-weight: 400 !important;
+	line-height: 1.45 !important;
+	letter-spacing: normal !important;
+	text-transform: none !important;
+}
+
+.wp-core-ui .wrap.nwz-ui .nwz-toggle-text small {
+	margin-top: 3px !important;
+}
+
+@media screen and (max-width: 782px) {
+	.wp-core-ui .wrap.nwz-ui :is(input[type="text"], input[type="password"], input[type="email"], input[type="search"], input[type="tel"], input[type="number"], input[type="url"], select) {
+		font-size: 16px !important;
+	}
 }
 
 /* Responsividade */

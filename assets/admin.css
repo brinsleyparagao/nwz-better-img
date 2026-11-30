@@ -87,7 +87,6 @@
 
 .nwzbi .nwzbi-delivery-copy { min-width: 0; }
 .nwzbi .nwzbi-delivery-copy .nwz-details { margin-top: 14px; }
-.nwzbi .nwzbi-delivery-copy textarea { width: 100%; font-family: var(--nwz-font-mono); }
 
 .nwzbi .nwzbi-delivery-visual {
 	display: flex;

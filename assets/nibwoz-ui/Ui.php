@@ -1,6 +1,6 @@
 <?php
 /**
- * NIBWOZ UI 1.2.0 — marcação padrão da interface dos plugins NIBWOZ.
+ * NIBWOZ UI 1.3.0 — marcação padrão da interface dos plugins NIBWOZ.
  *
  * O namespace leva a versão completa do kit: dois plugins com versões diferentes do kit
  * convivem no mesmo site sem conflito, e plugins com a mesma versão reaproveitam a mesma classe.
@@ -9,7 +9,7 @@
  * @package NIBWOZ\UI
  */
 
-namespace NIBWOZ\UI\V1_2_0;
+namespace NIBWOZ\UI\V1_3_0;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -22,7 +22,7 @@ if ( class_exists( __NAMESPACE__ . '\Ui', false ) ) {
  */
 final class Ui {
 
-	public const VERSION = '1.2.0';
+	public const VERSION = '1.3.0';
 
 	/**
 	 * Registra CSS e JS do kit com handles do plugin. Chame no admin_enqueue_scripts da tela do plugin.

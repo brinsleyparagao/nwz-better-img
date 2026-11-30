@@ -1,5 +1,16 @@
 # Changelog — NIBWOZ UI
 
+## 1.3.0 — 30/11/2026
+- Campos blindados contra CSS de tema, plugins e ambiente (origem: NIBWOZ hCaptcha 1.3.5 a 1.3.7, onde o campo de senha ficava com cerca de 49 px e borda mais escura num site de produção). Escopo `.wp-core-ui .wrap.nwz-ui` e `!important` em todas as propriedades visuais de `input[type=text|password|email|search|tel|number|url]`, `select` e `textarea`: borda 1 px `--nwz-gray`, raio 6 px, fundo branco, texto `#1e1e1e`, Manrope 14 px (16 px abaixo de 783 px), peso 400, 40 px de altura, padding 0 12 px, margem 0 1 px.
+- Campo de senha estilizado como os campos de texto (antes ficava com o estilo do core: raio 2 px e borda `#949494`).
+- `select` com 40 px também abaixo de 783 px (antes 42 px), padding 0 24 px 0 12 px, `line-height` 38 px e a seta do core fixada.
+- `textarea` monoespaçada 13 px mantida, com padding 8 px 12 px, altura mínima 96 px e margem 0.
+- Foco dos campos só com a borda azul de 2 px (borda `--nwz-blue` + anel de 1 px), sem o contorno afastado. Botões, links e `summary` mantêm o contorno de 2 px.
+- `.nwz-inline-field > div` com `align-items: center`: no celular o campo fica com 40 px em vez de esticar até os 44 px do botão.
+- Ajudas (`.nwz-field > small`, `.nwz-toggle-text small`) com estilo fixo: `--nwz-text-3`, 10,8333 px, `line-height` 1,45.
+- Padrão documentado: campo com botão e ajuda (`.nwz-field > .nwz-inline-field + small`).
+- Namespace `NIBWOZ\UI\V1_3_0`.
+
 ## 1.2.0 — 23/11/2026
 - Botão ocupado (`.is-busy`, `data-nwz-busy-on-submit`): o ícone do botão passa a ser o de atualização (`dashicons-update`) enquanto gira, em vez de girar o ícone original (o "salvo" girando não fazia sentido). Clique bloqueado enquanto ocupado; voltar pelo histórico (bfcache) solta o botão.
 - Aviso temporário novo: `Ui::toast( $mensagem, 'success'|'info', $ms = 4000 )` e evento `nwz:toast` para AJAX. Pílula grande no centro da tela (18 px, 700), entra com fade e escala e some com fade de 0,4 s; pausa com o ponteiro em cima; Esc ou clique fecham; `role="status"` anunciado pelo leitor de tela. Substitui o aviso fixo de sucesso no topo. Erros continuam em `Ui::notice()`.

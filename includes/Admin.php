@@ -7,7 +7,7 @@
 
 namespace NIBWOZ\BetterImg;
 
-use NIBWOZ\UI\V1_2_0\Ui;
+use NIBWOZ\UI\V1_3_0\Ui;
 
 if (!defined('ABSPATH')) { exit; }
 

@@ -1,4 +1,4 @@
-# NIBWOZ UI 1.2.0
+# NIBWOZ UI 1.3.0
 
 Kit visual único dos plugins WordPress da NIBWOZ: estrutura das telas, barra lateral, cabeçalho, cartões, botões, campos, interruptores, indicadores, avisos e estados. Estética Fluent adaptada à marca NIBWOZ: as 6 cores da marca e as fontes Manrope (texto) e Changa (marca). Extraído do NWZ Cache 1.0.3, que é a implementação de referência.
 
@@ -10,7 +10,7 @@ Kit visual único dos plugins WordPress da NIBWOZ: estrutura das telas, barra la
 |---|---|
 | `nibwoz-ui.css` | Todo o visual, limitado a `.nwz-ui`. Variáveis `--nwz-*`, classes `nwz-*`. |
 | `nibwoz-ui.js` | Comportamentos comuns: confirmação, alterações não salvas, botão ocupado. Sem dependências. |
-| `Ui.php` | Marcação padrão em PHP: estrutura, cabeçalho, aviso fixo, aviso temporário (toast), interruptor, número, indicador, selo, lista de definições. Namespace com a versão: `NIBWOZ\UI\V1_2_0`. |
+| `Ui.php` | Marcação padrão em PHP: estrutura, cabeçalho, aviso fixo, aviso temporário (toast), interruptor, número, indicador, selo, lista de definições. Namespace com a versão: `NIBWOZ\UI\V1_3_0`. |
 | `fonts/` | Manrope variável (200–800) e Changa 800, em woff2, subconjuntos latin e latin-ext, com as licenças SIL OFL 1.1. Servidas pelo próprio plugin. |
 | `nibwoz-wordmark.svg` | Marca NIBWOZ, fonte Changa (800) convertida em contornos, cor `#004fac` (azul da marca). Não depende de fonte carregada. |
 | `reference/nibwoz-ui-referencia.html` | Página com todos os componentes, autossuficiente. É o que se aprova visualmente. |
@@ -19,7 +19,7 @@ Kit visual único dos plugins WordPress da NIBWOZ: estrutura das telas, barra la
 ## Como um plugin usa o kit
 
 1. Copiar a pasta inteira para `assets/nibwoz-ui/` do plugin, sem alterar nada, incluindo `fonts/` (a pasta `reference/` pode ficar de fora do pacote final).
-2. Carregar o PHP: `require_once PLUGIN_DIR . 'assets/nibwoz-ui/Ui.php';` e `use NIBWOZ\UI\V1_2_0\Ui;`.
+2. Carregar o PHP: `require_once PLUGIN_DIR . 'assets/nibwoz-ui/Ui.php';` e `use NIBWOZ\UI\V1_3_0\Ui;`.
 3. Na tela do plugin (só nela), em `admin_enqueue_scripts`:
    ```php
    $ui = Ui::enqueue( 'nwzc', PLUGIN_URL . 'assets/nibwoz-ui/' );
@@ -91,6 +91,7 @@ if ( isset( $_GET['settings-updated'] ) && ! $errors ) { // phpcs:ignore WordPre
 | Interruptor | `label.nwz-toggle > input[hidden=0] + input[type=checkbox][role=switch] + .nwz-toggle-control + .nwz-toggle-text(strong, small)` |
 | Campo | `.nwz-field > label + (input/select/textarea ou .nwz-input-unit) + small` · grades `.nwz-fields-2`, `.nwz-fields-3` |
 | Campo com botão | `.nwz-inline-field > label + div(input + .button)` |
+| Campo com botão e ajuda | `.nwz-field > .nwz-inline-field(label + div(input + .button)) + small` · a ajuda é filha direta de `.nwz-field`, fora do `.nwz-inline-field` |
 | Avisos | `.nwz-notice.is-success/.is-error/.is-warning/.is-info > .dashicons + div > p` · processo em andamento: `.nwz-running-note` com `.nwz-live` |
 | Aviso temporário | `.nwz-toast.is-success/.is-info[role=status][data-nwz-toast][data-nwz-toast-ms][hidden] > .dashicons + span` (via `Ui::toast()` ou evento `nwz:toast`) |
 | Estado e progresso | `.nwz-state`, `.nwz-pill.is-ok/.is-stale/.is-error`, `.nwz-meter > .nwz-meter-label + .nwz-track[role=progressbar] > span`, `.nwz-counters` |
@@ -149,6 +150,28 @@ As fontes vêm do Google Fonts, mas o kit as serve da própria pasta `fonts/`, s
 | `--nwz-radius-ctl` / `--nwz-radius` / `--nwz-radius-lg` | 6 / 8 / 12 px | Controles / indicadores / cartões |
 | Cabeçalho | gradiente `--nwz-blue` → `--nwz-blue-head-end`, 135° | Só no `nwz-page-head` |
 
+## Campos blindados (desde a 1.3.0)
+
+CSS de tema, de plugins ou do ambiente (hospedagem, painéis de terceiros) chegou a deixar o campo de senha com cerca de 49 px e borda mais escura num site de produção. Desde a 1.3.0 o kit fixa a aparência dos campos, das ajudas e do foco com o escopo `.wp-core-ui .wrap.nwz-ui` (especificidade 0,4,1) e `!important` em cada propriedade visual. Só um seletor com ID e `!important` ainda vence.
+
+| Elemento | Valores fixos |
+|---|---|
+| `input[type=text\|password\|email\|search\|tel\|number\|url]`, `select`, `textarea` | borda 1 px `--nwz-gray`, raio `--nwz-radius-ctl`, fundo `--nwz-surface`, texto `#1e1e1e` (cor do core), peso 400, sem `letter-spacing`, `text-transform` nem sombra fora do foco, `box-sizing: border-box`, margem 0 1 px |
+| Campos de uma linha e `select` | Manrope (`--nwz-font`) 14 px; 16 px abaixo de 783 px, como o core (evita zoom automático no iOS) |
+| Campos de uma linha | 40 px de altura (mínima e máxima), padding 0 12 px, `line-height: normal` |
+| `select` | 40 px, padding 0 24 px 0 12 px, `line-height` 38 px (abaixo de 783 px o core deixaria 42 px), seta do core (Dashicons `arrow-down-alt2`, 16 px, `right 8px top 55%`), `appearance: none` |
+| `textarea` | monoespaçada (`--nwz-font-mono`) 13 px, padding 8 px 12 px, altura mínima 96 px, margem 0 (largura total) |
+| Foco dos campos (`:focus` e `:focus-visible`) | sem contorno; borda `--nwz-blue` e anel `0 0 0 1px` azul (2 px de azul). Botões, links e `summary` mantêm o contorno de 2 px afastado 2 px, só no teclado |
+| `.nwz-inline-field > div` | `align-items: center`: o campo não estica até os 44 px do botão no celular; campo com margem 0 |
+| `.nwz-input-unit input`, `.nwz-danger-field input` | margem 0; na zona de perigo a borda fica `--nwz-orange-text` (5,05:1) fora do foco |
+| Ajudas (`.nwz-field > small`, `.nwz-toggle-text small`) | bloco, `--nwz-text-3`, Manrope 10,8333 px, `line-height` 1,45, peso 400, margem 0 (3 px acima no interruptor) |
+
+Decisões da 1.3.0:
+- `textarea` continua monoespaçada: nos plugins ela recebe listas de caminhos, regras e trechos técnicos, em que alinhar caracteres ajuda a ler.
+- A ajuda de campo do kit é sempre `small` (10,8333 px), filha direta de `.nwz-field` ou dentro de `.nwz-toggle-text`. `p.description` (13 px, do core) não faz parte do kit: nas telas do kit, troque por `small`. O tamanho de 10,8333 px é o que os plugins já mostravam (o `small` do navegador sobre 13 px); foi mantido para não mudar a aparência.
+- Campos de e-mail, busca e telefone entram na mesma proteção, para nenhum tipo de campo de texto ficar de fora.
+- Plugins que tinham uma cópia desta camada no próprio CSS (hCaptcha 1.3.6 e 1.3.7) removem a cópia ao adotar a 1.3.0.
+
 ## Regras que não mudam
 
 - Tudo dentro de `.nwz-ui`. O kit não estiliza nada fora das telas dos plugins, e o módulo Fluent Design do NWZ WP Control não altera as telas dos plugins.
@@ -161,7 +184,7 @@ As fontes vêm do Google Fonts, mas o kit as serve da própria pasta `fonts/`, s
 
 ## Atualizar o kit
 
-1. Alterar aqui, subir a versão (`VERSION` em `Ui.php`, cabeçalhos do CSS e do JS, `CHANGELOG.md`) e trocar o namespace para a nova versão (por exemplo `V1_3_0`).
+1. Alterar aqui, subir a versão (`VERSION` em `Ui.php`, cabeçalhos do CSS e do JS, `CHANGELOG.md`) e trocar o namespace para a nova versão (por exemplo `V1_4_0`).
 2. Regenerar a página de referência e conferir: axe sem violações, cor dos ícones igual à do texto, 1440 px e 390 px.
 3. Publicar o kit nas referências do projeto.
 4. Em cada plugin, numa versão nova do plugin: copiar a pasta, trocar o `use` do namespace e testar no brinsley.com.br com o Elementor ativo.
@@ -174,5 +197,6 @@ Os plugins não se atualizam sozinhos quando o kit muda: cada um acompanha na su
 - Elementor ativo; esquemas de cores Padrão e Moderno.
 - Ícones de todos os botões na cor do texto (inclusive desativados).
 - Aviso de alterações não salvas aparece e some; salvar pela barra lateral funciona em todas as telas com formulário.
-- axe sem violações; navegação por teclado com foco visível.
+- axe sem violações; navegação por teclado com foco visível (campos: borda azul de 2 px; botões: contorno de 2 px).
+- Campos e ajudas iguais aos da página de referência, inclusive com CSS hostil injetado na página (altura, borda, fonte, cor, sombra, foco, seta do select, `small`).
 - Nenhum CSS ou JS do kit carregado fora das telas do plugin.
