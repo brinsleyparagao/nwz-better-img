@@ -1,5 +1,12 @@
 # Changelog — NIBWOZ UI
 
+## 1.4.0 — 30/11/2026
+- Componente novo `Ui::about( array $args )`: a seção Sobre padrão de todos os plugins NIBWOZ (modelo: NIBWOZ hCaptcha 1.3.8). Cabeçalho, grade com Development, Support and documentation, About NIBWOZ e Storage and connections, e segunda grade opcional (Uninstall, Restore default settings) desenhada por callbacks do plugin.
+- Nomes (Brinsley Aragão, NIBWOZ), e-mail, links e ícones fixos no kit; todos os rótulos chegam traduzidos em `$args` (chaves e textos-padrão em inglês e pt_BR no README). Links externos com `target="_blank" rel="noopener noreferrer"`; ícones `aria-hidden`; saída escapada.
+- A faixa `.nwz-about-hero` deixa de ser usada na seção Sobre (a classe continua no CSS por compatibilidade).
+- Nenhuma mudança de CSS ou JS além do número da versão.
+- Namespace `NIBWOZ\UI\V1_4_0`.
+
 ## 1.3.0 — 30/11/2026
 - Campos blindados contra CSS de tema, plugins e ambiente (origem: NIBWOZ hCaptcha 1.3.5 a 1.3.7, onde o campo de senha ficava com cerca de 49 px e borda mais escura num site de produção). Escopo `.wp-core-ui .wrap.nwz-ui` e `!important` em todas as propriedades visuais de `input[type=text|password|email|search|tel|number|url]`, `select` e `textarea`: borda 1 px `--nwz-gray`, raio 6 px, fundo branco, texto `#1e1e1e`, Manrope 14 px (16 px abaixo de 783 px), peso 400, 40 px de altura, padding 0 12 px, margem 0 1 px.
 - Campo de senha estilizado como os campos de texto (antes ficava com o estilo do core: raio 2 px e borda `#949494`).

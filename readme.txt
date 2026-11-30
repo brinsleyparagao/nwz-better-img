@@ -4,7 +4,7 @@ Tags: image optimization, webp, avif, compress images, media library
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.3
-Stable tag: 1.4.0
+Stable tag: 1.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,6 +72,10 @@ The plugin ships with a Brazilian Portuguese (pt_BR) translation and a POT file 
 
 == Changelog ==
 
+= 1.5.0 =
+* Interface: updated to NIBWOZ UI 1.4.0. The About section now follows the standard layout of all NIBWOZ plugins: development, support and documentation, about NIBWOZ, storage and connections, and an Uninstall card with its own "Save preference" button.
+* The uninstall preference keeps the same option and the same behavior.
+
 = 1.4.0 =
 * Interface: updated to NIBWOZ UI 1.3.0. Fields (number, select, text area and the confirmation field) and help texts keep the same look even when the theme, other plugins or the server environment add their own admin CSS. Select boxes are 40 px tall on small screens too.
 * Focused fields show only the blue border; buttons keep the keyboard focus outline.
@@ -97,6 +101,9 @@ The plugin ships with a Brazilian Portuguese (pt_BR) translation and a POT file 
 * Accessible field names, no extra queries on public pages and faster delivery.
 
 == Upgrade Notice ==
+
+= 1.5.0 =
+Standard About section (NIBWOZ UI 1.4.0). No change to optimization, delivery or stored data.
 
 = 1.4.0 =
 Interface update (NIBWOZ UI 1.3.0). No change to optimization or delivery.

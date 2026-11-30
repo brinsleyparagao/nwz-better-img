@@ -7,7 +7,7 @@
 
 namespace NIBWOZ\BetterImg;
 
-use NIBWOZ\UI\V1_3_0\Ui;
+use NIBWOZ\UI\V1_4_0\Ui;
 
 if (!defined('ABSPATH')) { exit; }
 
@@ -290,7 +290,7 @@ final class Admin {
         ];
         $items=[];
         foreach ($sections as $id=>[$label,$icon]) { $items[]=[$label,self::pageUrl($id),$icon,$view===$id]; }
-        $forms=['settings'=>['nwzbi-settings',__('Save settings','nibwoz-better-img')],'about'=>['nwzbi-uninstall',__('Save','nibwoz-better-img')]];
+        $forms=['settings'=>['nwzbi-settings',__('Save settings','nibwoz-better-img')]];
         Ui::shell_open([
             'title'=>'NIBWOZ Better Img','product'=>'Better Img',
             /* translators: %s: plugin version number. */
@@ -597,21 +597,47 @@ final class Admin {
     }
 
     private static function about(): string {
+        return self::capture(static fn() => Ui::about([
+            'kicker'=>__('Information','nibwoz-better-img'),
+            'title'=>__('About','nibwoz-better-img'),
+            /* translators: %s: plugin name. */
+            'intro'=>sprintf(__('Development, environment, support and storage of %s.','nibwoz-better-img'),'NIBWOZ Better Img'),
+            'development_title'=>__('Development','nibwoz-better-img'),
+            'developer_label'=>__('Developer','nibwoz-better-img'),
+            'company_label'=>__('Company','nibwoz-better-img'),
+            'version_label'=>__('Installed version','nibwoz-better-img'),
+            'kit_label'=>__('Interface kit','nibwoz-better-img'),
+            'support_title'=>__('Support and documentation','nibwoz-better-img'),
+            'support_text'=>__('For questions about the plugin or services, use the official company channels.','nibwoz-better-img'),
+            'kb_label'=>__('Knowledge base','nibwoz-better-img'),
+            'ticket_label'=>__('Open a ticket','nibwoz-better-img'),
+            'nibwoz_title'=>__('About NIBWOZ','nibwoz-better-img'),
+            'nibwoz_text'=>__('Hosting, WordPress, domains, development and technical support.','nibwoz-better-img'),
+            'site_label'=>__('NIBWOZ website','nibwoz-better-img'),
+            'company_link_label'=>__('About the company','nibwoz-better-img'),
+            'storage_title'=>__('Storage and connections','nibwoz-better-img'),
+            'privacy_label'=>__('NIBWOZ privacy policy','nibwoz-better-img'),
+            'uninstall_title'=>__('Uninstall','nibwoz-better-img'),
+            'restore_title'=>__('Restore default settings','nibwoz-better-img'),
+            'version'=>VERSION,
+            'storage_items'=>[
+                __('Optimized copies are saved in the uploads folder, under <code>nwz-better-img/</code>. The original files and the Media Library metadata are never changed.','nibwoz-better-img'),
+                __('Settings and processing records stay in this site\'s database (option <code>nwzbi_settings</code> and the <code>nwzbi_</code> tables).','nibwoz-better-img'),
+                __('No external service is contacted and nothing is sent to NIBWOZ. Background conversions are requests from the site to itself (<code>admin-post.php</code>).','nibwoz-better-img'),
+                __('Uninstalling keeps everything unless "Delete all data on uninstall" is on; then the settings, tables and optimized copies are removed. The original files are always kept.','nibwoz-better-img'),
+            ],
+            'uninstall'=>[self::class,'uninstallForm'],
+        ]));
+    }
+
+    /** Form of the Uninstall card in the About section (same action, nonce and option as before). */
+    public static function uninstallForm(): void {
         $settings=Core::settings();
-        $external=' target="_blank" rel="noopener noreferrer"';
-        $html=self::pageHead(__('Information','nibwoz-better-img'),__('About the plugin','nibwoz-better-img'),__('Development, environment, support and storage of NIBWOZ Better Img.','nibwoz-better-img'));
-        /* translators: 1: plugin version, 2: NIBWOZ UI kit version. */
-        $versions=sprintf(__('Version %1$s · NIBWOZ UI %2$s','nibwoz-better-img'),VERSION,Ui::VERSION);
-        $html.='<div class="nwz-about-hero"><img class="nwz-wordmark is-large" src="' . esc_url(plugins_url('assets/nibwoz-ui/nibwoz-wordmark.svg',FILE)) . '" alt="NIBWOZ" width="208" height="55"><div><h2>NIBWOZ Better Img</h2><p>' . esc_html__('Non-destructive optimization for the WordPress Media Library.','nibwoz-better-img') . '</p><p>' . esc_html($versions) . '</p></div></div><div class="nwz-grid-2">';
-        $html.='<section class="nwz-card"><h3>' . esc_html__('Development','nibwoz-better-img') . '</h3>' . self::dl([[__('Developer','nibwoz-better-img'),'Brinsley Aragão'],[__('Company','nibwoz-better-img'),'NIBWOZ'],[__('Plugin version','nibwoz-better-img'),esc_html(VERSION)],[__('Interface kit','nibwoz-better-img'),esc_html('NIBWOZ UI ' . Ui::VERSION)]]) . '</section>';
-        $html.='<section class="nwz-card"><h3>' . esc_html__('Environment','nibwoz-better-img') . '</h3>' . self::dl([['WordPress',esc_html((string)get_bloginfo('version'))],['PHP',esc_html(PHP_VERSION)],[__('Installation','nibwoz-better-img'),esc_html(is_multisite() ? __('Multisite','nibwoz-better-img') : __('Single site','nibwoz-better-img'))]]) . '</section>';
-        $html.='<section class="nwz-card"><h3>' . esc_html__('About NIBWOZ','nibwoz-better-img') . '</h3><p>' . esc_html__('Hosting, WordPress, domains, development and technical support.','nibwoz-better-img') . '</p><div class="nwz-actions"><a class="button button-primary" href="https://nibwoz.com/"' . $external . '>' . self::icon('dashicons-admin-site-alt3') . esc_html__('NIBWOZ website','nibwoz-better-img') . '</a><a class="button" href="https://nibwoz.com/sobre/"' . $external . '>' . self::icon('dashicons-building') . esc_html__('About the company','nibwoz-better-img') . '</a></div></section>';
-        $html.='<section class="nwz-card"><h3>' . esc_html__('Support and documentation','nibwoz-better-img') . '</h3><p>' . esc_html__('For questions about the plugin or the services, use the company\'s official channels.','nibwoz-better-img') . '</p><p><a href="mailto:falecom@nibwoz.com">falecom@nibwoz.com</a></p><div class="nwz-actions"><a class="button" href="https://central.nibwoz.com/knowledgebase"' . $external . '>' . self::icon('dashicons-book') . esc_html__('Knowledge base','nibwoz-better-img') . '</a><a class="button" href="https://central.nibwoz.com/submitticket.php"' . $external . '>' . self::icon('dashicons-sos') . esc_html__('Open a ticket','nibwoz-better-img') . '</a></div></section>';
-        $html.='<section class="nwz-card nwz-span-all"><h3>' . esc_html__('Storage and delivery','nibwoz-better-img') . '</h3><ul class="nwz-list"><li>' . esc_html__('The original files and the Media Library metadata are not changed.','nibwoz-better-img') . '</li><li>' . esc_html__('Optimized copies are stored in uploads/nwz-better-img/year/month, keeping any existing subfolders.','nibwoz-better-img') . '</li><li>' . esc_html__('Settings and records stay in this WordPress site. The plugin sends no telemetry to NIBWOZ.','nibwoz-better-img') . '</li><li>' . esc_html__('Public delivery is optional, off by default and does not depend on .htaccess rules.','nibwoz-better-img') . '</li></ul><p><a href="https://nibwoz.com/politica-de-privacidade/"' . $external . '>' . esc_html__('NIBWOZ privacy policy','nibwoz-better-img') . '</a></p></section>';
-        $html.='<section class="nwz-card nwz-card-critical nwz-span-all"><h3>' . esc_html__('Uninstall and database','nibwoz-better-img') . '</h3><form id="nwzbi-uninstall" method="post" action="' . esc_url(admin_url('admin-post.php')) . '" data-nwz-settings><input type="hidden" name="action" value="nwzbi_action"><input type="hidden" name="do" value="save_uninstall">' . wp_nonce_field('nwzbi_save_uninstall','_wpnonce',true,false)
+        $form='<form id="nwzbi-uninstall" method="post" action="' . esc_url(admin_url('admin-post.php')) . '"><input type="hidden" name="action" value="nwzbi_action"><input type="hidden" name="do" value="save_uninstall">' . wp_nonce_field('nwzbi_save_uninstall','_wpnonce',true,false)
             . self::toggle('uninstall_cleanup','uninstall_cleanup',!empty($settings['uninstall_cleanup']),__('Delete all data on uninstall','nibwoz-better-img'),__('Removes the settings, queues, records and optimized copies created by the plugin, only when it is deleted from the Plugins screen.','nibwoz-better-img'))
-            . '<p class="description">' . esc_html__('Off is the safe default: deactivating or uninstalling keeps the data for a possible reinstall. On runs the complete, verified cleanup; the original WordPress files are always preserved.','nibwoz-better-img') . '</p></form></section></div>';
-        return $html;
+            . '<p class="description">' . esc_html__('Off is the safe default: deactivating or uninstalling keeps the data for a possible reinstall. On runs the complete, verified cleanup; the original WordPress files are always preserved.','nibwoz-better-img') . '</p>'
+            . '<div class="nwz-actions"><button class="button" type="submit" data-nwz-busy-on-submit>' . self::icon('dashicons-saved') . esc_html__('Save preference','nibwoz-better-img') . '</button></div></form>';
+        echo wp_kses($form,self::allowedHtml());
     }
 
     public static function queueStatus(): void {

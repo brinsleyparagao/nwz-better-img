@@ -1,5 +1,5 @@
 /*!
- * NIBWOZ UI 1.3.0 — comportamentos comuns da interface dos plugins NIBWOZ.
+ * NIBWOZ UI 1.4.0 — comportamentos comuns da interface dos plugins NIBWOZ.
  * Sem dependências. Só age dentro de .nwz-ui e por atributos data-nwz-*.
  */
 (function () {
