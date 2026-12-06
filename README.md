@@ -2,7 +2,7 @@
 
 Non-destructive WebP and AVIF optimization for the WordPress Media Library. Originals stay intact, every copy is validated before it is published, and public delivery of the optimized files is optional.
 
-![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+![License: GPL v2 or later](https://img.shields.io/badge/license-GPLv2%2B-blue.svg)
 ![WordPress 6.4+](https://img.shields.io/badge/WordPress-6.4%2B-21759b.svg)
 ![PHP 8.3+](https://img.shields.io/badge/PHP-8.3%2B-777bb4.svg)
 
@@ -56,4 +56,4 @@ The plugin collects no personal data, sets no cookies, sends no telemetry and co
 
 ## License
 
-[MIT](LICENSE) © 2026 Brinsley Aragão (NIBWOZ). The bundled Manrope and Changa fonts are licensed under the SIL Open Font License 1.1 (see `assets/nibwoz-ui/fonts/`).
+[GPLv2 or later](LICENSE) © 2026 Brinsley Aragão (NIBWOZ). The bundled Manrope and Changa fonts are licensed under the SIL Open Font License 1.1, which is GPL-compatible (see `assets/nibwoz-ui/fonts/`).
