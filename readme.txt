@@ -4,9 +4,9 @@ Tags: image optimization, webp, avif, compress images, media library
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.3
-Stable tag: 1.5.0
-License: GPLv2 or later
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Stable tag: 1.5.1
+License: MIT
+License URI: https://opensource.org/license/mit
 
 Non-destructive WebP and AVIF optimization for the Media Library: originals stay intact, copies are validated and delivery is optional.
 
@@ -72,6 +72,10 @@ The plugin ships with a Brazilian Portuguese (pt_BR) translation and a POT file 
 
 == Changelog ==
 
+= 1.5.1 =
+* License changed to MIT (bundled fonts remain under the SIL Open Font License 1.1).
+* Plugin URI now points to the public GitHub repository.
+
 = 1.5.0 =
 * Interface: updated to NIBWOZ UI 1.4.0. The About section now follows the standard layout of all NIBWOZ plugins: development, support and documentation, about NIBWOZ, storage and connections, and an Uninstall card with its own "Save preference" button.
 * The uninstall preference keeps the same option and the same behavior.
@@ -101,6 +105,9 @@ The plugin ships with a Brazilian Portuguese (pt_BR) translation and a POT file 
 * Accessible field names, no extra queries on public pages and faster delivery.
 
 == Upgrade Notice ==
+
+= 1.5.1 =
+License change to MIT. No change to features or stored data.
 
 = 1.5.0 =
 Standard About section (NIBWOZ UI 1.4.0). No change to optimization, delivery or stored data.
