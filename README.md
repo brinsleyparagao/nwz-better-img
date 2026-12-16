@@ -37,7 +37,7 @@ The screens are under **Tools > NWZ Better Img**.
 | WordPress | 6.4 or later (tested up to 7.2) |
 | PHP | 8.3 or later |
 | Site type | Single site |
-| Latest release | 1.5.3 |
+| Latest release | 1.5.4 |
 
 ## Installation
 

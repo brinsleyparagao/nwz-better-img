@@ -4,7 +4,7 @@ Tags: image optimization, webp, avif, compress images, media library
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.5.3
+Stable tag: 1.5.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,6 +72,9 @@ The plugin ships with a Brazilian Portuguese (pt_BR) translation and a POT file 
 
 == Changelog ==
 
+= 1.5.4 =
+* Releases on GitHub are published automatically when a version tag is pushed, with the release notes and the installation ZIP attached.
+
 = 1.5.3 =
 * Security policy (SECURITY.md) with private channels for reporting vulnerabilities.
 * Tested up to WordPress 7.2.
@@ -114,6 +117,9 @@ The plugin ships with a Brazilian Portuguese (pt_BR) translation and a POT file 
 * Accessible field names, no extra queries on public pages and faster delivery.
 
 == Upgrade Notice ==
+
+= 1.5.4 =
+Maintenance release with no changes to the plugin code. Settings, optimized copies and stored data are kept.
 
 = 1.5.3 =
 Maintenance release, tested up to WordPress 7.2. Settings, optimized copies and stored data are kept.

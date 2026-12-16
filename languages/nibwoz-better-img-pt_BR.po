@@ -2,10 +2,10 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: NIBWOZ Better Img 1.5.3\n"
+"Project-Id-Version: NIBWOZ Better Img 1.5.4\n"
 "Report-Msgid-Bugs-To: https://nibwoz.com/\n"
-"POT-Creation-Date: 2026-12-16T13:00:58+00:00\n"
-"PO-Revision-Date: 2026-12-16 13:00+0000\n"
+"POT-Creation-Date: 2026-12-16T23:31:42+00:00\n"
+"PO-Revision-Date: 2026-12-16 23:31+0000\n"
 "Last-Translator: NIBWOZ\n"
 "Language-Team: Portuguese (Brazil)\n"
 "Language: pt_BR\n"

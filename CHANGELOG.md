@@ -2,6 +2,10 @@
 
 All notable changes to NIBWOZ Better Img. Versions follow the `Version` header of the plugin.
 
+## [1.5.4] - 2026-12-16
+### Added
+- Releases on GitHub are published automatically when a version tag is pushed, with the release notes and the installation ZIP attached.
+
 ## [1.5.3] - 2026-12-16
 ### Added
 - Security policy (SECURITY.md) with private channels for reporting vulnerabilities.
@@ -57,4 +61,5 @@ All notable changes to NIBWOZ Better Img. Versions follow the `Version` header o
 ### Changed
 - Accessible field names, no extra queries on public pages and faster delivery.
 
+[1.5.4]: ../../releases/tag/v1.5.4
 [1.5.3]: ../../releases/tag/v1.5.3
