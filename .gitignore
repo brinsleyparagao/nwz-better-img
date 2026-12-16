@@ -1,12 +1,20 @@
-# NIBWOZ Better Img: only the files the plugin needs are published.
-# Everything else in the local folder (docs, internal notes, tests, builds, zips) stays private.
+# NIBWOZ Better Img: only the plugin and the repository files are published.
+# Internal notes (docs/), tests and tools (dev/) and release ZIPs (dist/) stay in the local folder.
 /*
 !/.gitignore
+!/.gitattributes
 !/nibwoz-better-img.php
 !/uninstall.php
 !/readme.txt
 !/README.md
+!/CHANGELOG.md
+!/SECURITY.md
 !/LICENSE
 !/includes/
 !/assets/
 !/languages/
+.env
+*.log
+*.zip
+.DS_Store
+Thumbs.db

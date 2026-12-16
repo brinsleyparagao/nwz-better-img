@@ -3,12 +3,12 @@
  * Plugin Name:       NIBWOZ Better Img
  * Plugin URI:        https://github.com/brinsleyparagao/nwz-better-img
  * Description:       Non-destructive image optimization to WebP, AVIF or the original format, with a background queue and optional delivery.
- * Version:           1.5.2
+ * Version:           1.5.3
  * Requires at least: 6.4
  * Requires PHP:      8.3
  * Author:            Brinsley Aragão / NIBWOZ
  * Author URI:        https://nibwoz.com/sobre/
- * License:           GPLv2 or later
+ * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       nibwoz-better-img
  * Domain Path:       /languages
@@ -20,7 +20,7 @@ namespace NIBWOZ\BetterImg;
 
 if (!defined('ABSPATH')) { exit; }
 
-const VERSION = '1.5.2';
+const VERSION = '1.5.3';
 const FILE = __FILE__;
 
 require_once __DIR__ . '/includes/Core.php';
